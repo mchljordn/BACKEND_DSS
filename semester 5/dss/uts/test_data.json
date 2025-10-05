@@ -1,0 +1,33 @@
+{
+  "kriteria": [
+    {
+      "nama": "Harga",
+      "bobot": 0.3,
+      "is_benefit": false
+    },
+    {
+      "nama": "Kualitas",
+      "bobot": 0.4,
+      "is_benefit": true
+    },
+    {
+      "nama": "Garansi",
+      "bobot": 0.3,
+      "is_benefit": true
+    }
+  ],
+  "alternatif": [
+    {
+      "nama": "Produk A",
+      "nilai": [100000, 8.5, 24]
+    },
+    {
+      "nama": "Produk B", 
+      "nilai": [150000, 9.0, 12]
+    },
+    {
+      "nama": "Produk C",
+      "nilai": [120000, 7.5, 18]
+    }
+  ]
+}
