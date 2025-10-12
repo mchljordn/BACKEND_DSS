@@ -1,7 +1,9 @@
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.staticfiles import StaticFiles
 from models import DSSRequest
 import dss
+import os
 
 app = FastAPI(
     title="DSS Calculator API",
@@ -12,11 +14,16 @@ app = FastAPI(
 # ✅ Izinkan CORS
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],      # Bisa diganti list origin spesifik
+    allow_origins=["*"],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
+# Mount static files for templates
+template_dir = os.path.join(os.path.dirname(__file__), "template")
+if os.path.exists(template_dir):
+    app.mount("/template", StaticFiles(directory=template_dir), name="template")
 
 @app.get("/")
 def home():
@@ -24,7 +31,7 @@ def home():
 
 @app.get("/example")
 def get_example_data():
-    """Endpoint untuk mendapatkan contoh format data yang benar"""
+    
     return {
         "kriteria": [
             {"nama": "Harga", "bobot": 0.3, "is_benefit": False},
@@ -108,3 +115,7 @@ def hitung_topsis(data: DSSRequest):
         if isinstance(e, HTTPException):
             raise e
         raise HTTPException(status_code=500, detail=f"Error dalam perhitungan TOPSIS: {str(e)}")
+
+if __name__ == "__main__":
+    import uvicorn
+    uvicorn.run(app, host="0.0.0.0", port=8000)

@@ -1,7 +1,6 @@
 from typing import List, Dict
 from models import Kriteria, Alternatif
 import math
-import math
 
 def saw(kriteria: List[Kriteria], alternatif: List[Alternatif]) -> List[Dict]:
     hasil = []

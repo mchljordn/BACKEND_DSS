@@ -1,0 +1,41 @@
+/* Basic reset and body styling for Windows 95 theme */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'MS Sans Serif', 'Tahoma', sans-serif;
+  font-size: 11px;
+  background-color: #c0c0c0;
+  color: #000000;
+  -webkit-font-smoothing: none;
+  -moz-osx-font-smoothing: none;
+}
+
+html {
+  background-color: #c0c0c0;
+}
+
+#root {
+  min-height: 100vh;
+  background-color: #c0c0c0;
+}
+
+code {
+  font-family: 'MS Sans Serif', monospace;
+}
+
+/* Override any default browser styles */
+button, input, select, textarea {
+  font-family: 'MS Sans Serif', 'Tahoma', sans-serif;
+  font-size: 11px;
+}
+
+/* Remove default focus outlines and use Windows 95 style */
+*:focus {
+  outline: 1px dotted #000000;
+  outline-offset: -2px;
+}

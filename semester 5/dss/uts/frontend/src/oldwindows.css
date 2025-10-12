@@ -1,0 +1,561 @@
+/* Old Windows UI Style CSS */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'MS Sans Serif', sans-serif;
+  font-size: 11px;
+  background-color: #c0c0c0;
+  margin: 0;
+  padding: 0;
+  color: #000000;
+}
+
+.window {
+  background-color: #c0c0c0;
+  border: 2px outset #c0c0c0;
+  margin: 10px;
+  box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.window-header {
+  background: linear-gradient(90deg, #0000ff 0%, #000080 100%);
+  color: white;
+  padding: 2px 4px;
+  font-weight: bold;
+  font-size: 11px;
+  border-bottom: 1px solid #808080;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.window-content {
+  padding: 8px;
+  background-color: #c0c0c0;
+}
+
+.button {
+  background-color: #c0c0c0;
+  border: 1px outset #c0c0c0;
+  padding: 2px 16px;
+  font-size: 11px;
+  font-family: 'MS Sans Serif', sans-serif;
+  cursor: pointer;
+  margin: 2px;
+  min-height: 23px;
+}
+
+.button:hover {
+  background-color: #d4d4d4;
+}
+
+.button:active {
+  border: 1px inset #c0c0c0;
+  background-color: #a0a0a0;
+}
+
+.button:disabled {
+  color: #808080;
+  background-color: #c0c0c0;
+  cursor: default;
+}
+
+.input-field {
+  border: 2px inset #c0c0c0;
+  background-color: white;
+  padding: 2px 4px;
+  font-size: 11px;
+  font-family: 'MS Sans Serif', sans-serif;
+  margin: 2px;
+}
+
+.input-field:focus {
+  outline: none;
+  background-color: #ffffcc;
+}
+
+.select-field {
+  border: 2px inset #c0c0c0;
+  background-color: white;
+  padding: 2px;
+  font-size: 11px;
+  font-family: 'MS Sans Serif', sans-serif;
+  margin: 2px;
+}
+
+.group-box {
+  border: 1px solid #808080;
+  margin: 4px;
+  padding: 8px;
+  background-color: #c0c0c0;
+  position: relative;
+}
+
+.group-box-title {
+  position: absolute;
+  top: -6px;
+  left: 8px;
+  background-color: #c0c0c0;
+  padding: 0 4px;
+  font-size: 11px;
+  font-weight: normal;
+}
+
+.table-container {
+  border: 2px inset #c0c0c0;
+  background-color: white;
+  margin: 4px 0;
+  overflow: auto;
+}
+
+.classic-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 11px;
+  background-color: white;
+}
+
+.classic-table th {
+  background-color: #c0c0c0;
+  border: 1px solid #808080;
+  padding: 4px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.classic-table td {
+  border: 1px solid #c0c0c0;
+  padding: 4px;
+  text-align: center;
+}
+
+.classic-table tr:nth-child(even) {
+  background-color: #f0f0f0;
+}
+
+.classic-table tr:hover {
+  background-color: #316ac5;
+  color: white;
+}
+
+.status-bar {
+  background-color: #c0c0c0;
+  border-top: 1px solid #808080;
+  padding: 2px 8px;
+  font-size: 11px;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 20px;
+  display: flex;
+  align-items: center;
+}
+
+.toolbar {
+  background-color: #c0c0c0;
+  border-bottom: 1px solid #808080;
+  padding: 4px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+}
+
+.menu-bar {
+  background-color: #c0c0c0;
+  border-bottom: 1px solid #808080;
+  padding: 0;
+  font-size: 11px;
+}
+
+.menu-item {
+  display: inline-block;
+  padding: 4px 8px;
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+
+.menu-item:hover {
+  border: 1px outset #c0c0c0;
+  background-color: #d4d4d4;
+}
+
+.menu-item:active {
+  border: 1px inset #c0c0c0;
+  background-color: #a0a0a0;
+}
+
+.progress-bar {
+  border: 2px inset #c0c0c0;
+  height: 20px;
+  background-color: #c0c0c0;
+  margin: 4px 0;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background-color: #0000ff;
+  transition: width 0.3s ease;
+}
+
+.tab-container {
+  margin: 4px 0;
+}
+
+.tab-headers {
+  display: flex;
+  border-bottom: 1px solid #808080;
+  background-color: #c0c0c0;
+}
+
+.tab-header {
+  padding: 4px 12px;
+  border: 1px solid #808080;
+  border-bottom: none;
+  background-color: #c0c0c0;
+  cursor: pointer;
+  margin-right: 2px;
+  font-size: 11px;
+}
+
+.tab-header.active {
+  background-color: #c0c0c0;
+  border-bottom: 1px solid #c0c0c0;
+  position: relative;
+  z-index: 1;
+}
+
+.tab-header:not(.active) {
+  background-color: #a0a0a0;
+  margin-top: 2px;
+}
+
+.tab-content {
+  border: 1px solid #808080;
+  border-top: none;
+  padding: 8px;
+  background-color: #c0c0c0;
+  min-height: 200px;
+}
+
+.checkbox {
+  margin: 2px 4px 2px 0;
+}
+
+.radio {
+  margin: 2px 4px 2px 0;
+}
+
+.label {
+  font-size: 11px;
+  margin: 2px 4px;
+  display: inline-block;
+}
+
+.text-area {
+  border: 2px inset #c0c0c0;
+  background-color: white;
+  padding: 4px;
+  font-size: 11px;
+  font-family: 'MS Sans Serif', monospace;
+  resize: none;
+  margin: 2px;
+}
+
+.list-box {
+  border: 2px inset #c0c0c0;
+  background-color: white;
+  margin: 2px;
+  max-height: 150px;
+  overflow-y: auto;
+}
+
+.list-item {
+  padding: 2px 4px;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.list-item:hover {
+  background-color: #316ac5;
+  color: white;
+}
+
+.list-item.selected {
+  background-color: #316ac5;
+  color: white;
+}
+
+.separator {
+  height: 1px;
+  background-color: #808080;
+  margin: 4px 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 10px;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 -4px;
+}
+
+.col {
+  flex: 1;
+  padding: 0 4px;
+  margin: 4px 0;
+}
+
+.col-6 {
+  flex: 0 0 50%;
+  padding: 0 4px;
+  margin: 4px 0;
+}
+
+.col-4 {
+  flex: 0 0 33.333%;
+  padding: 0 4px;
+  margin: 4px 0;
+}
+
+.col-3 {
+  flex: 0 0 25%;
+  padding: 0 4px;
+  margin: 4px 0;
+}
+
+.alert {
+  border: 2px outset #c0c0c0;
+  padding: 8px;
+  margin: 4px 0;
+  background-color: #ffffcc;
+  font-size: 11px;
+}
+
+.alert.error {
+  background-color: #ffcccc;
+  border-color: #ff0000;
+}
+
+.alert.success {
+  background-color: #ccffcc;
+  border-color: #00ff00;
+}
+
+.alert.info {
+  background-color: #ccccff;
+  border-color: #0000ff;
+}
+
+/* Loading spinner in old Windows style */
+.loading {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border: 2px solid #c0c0c0;
+  border-top: 2px solid #0000ff;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 16px;
+  height: 16px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: #c0c0c0;
+  border: 1px inset #c0c0c0;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #c0c0c0;
+  border: 1px outset #c0c0c0;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #d4d4d4;
+}
+
+::-webkit-scrollbar-corner {
+  background-color: #c0c0c0;
+}
+
+/* Dialog box style */
+.dialog {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #c0c0c0;
+  border: 2px outset #c0c0c0;
+  box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+  min-width: 400px;
+  max-width: 600px;
+  max-height: 80vh;
+  overflow: auto;
+}
+
+.dialog-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.3);
+  z-index: 999;
+}
+
+.dialog-buttons {
+  text-align: right;
+  padding: 8px;
+  border-top: 1px solid #808080;
+  background-color: #c0c0c0;
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+/* File input styling */
+input[type="file"] {
+  border: 2px inset #c0c0c0;
+  background-color: white;
+  padding: 2px 4px;
+  font-size: 11px;
+  font-family: 'MS Sans Serif', sans-serif;
+  margin: 2px;
+}
+
+/* CSV preview styles */
+.csv-preview {
+  max-height: 200px;
+  overflow: auto;
+  border: 2px inset #c0c0c0;
+  background-color: white;
+  font-family: monospace;
+  font-size: 10px;
+  padding: 4px;
+  white-space: pre;
+}
+
+/* Import section specific styles */
+.import-section {
+  background-color: #f0f0f0;
+  border: 1px solid #808080;
+  padding: 8px;
+  margin: 8px 0;
+}
+
+.import-buttons {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.import-help {
+  font-size: 10px;
+  color: #808080;
+  line-height: 1.3;
+  padding: 4px;
+  background-color: #ffffcc;
+  border: 1px solid #cccc99;
+}
+
+/* Additional Windows 95 specific elements */
+.window-minimize, .window-maximize, .window-close {
+  width: 16px;
+  height: 14px;
+  border: 1px outset #c0c0c0;
+  background-color: #c0c0c0;
+  margin-left: 2px;
+  cursor: pointer;
+  font-size: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.window-minimize:active, .window-maximize:active, .window-close:active {
+  border: 1px inset #c0c0c0;
+}
+
+.window-controls {
+  display: flex;
+  align-items: center;
+}
+
+/* System colors */
+.text-disabled {
+  color: #808080;
+}
+
+.text-highlight {
+  background-color: #316ac5;
+  color: white;
+}
+
+/* Focus styles */
+.input-field:focus,
+.select-field:focus,
+.text-area:focus {
+  outline: 1px dotted #000000;
+  outline-offset: -2px;
+}
+
+/* Button states */
+.button.default {
+  border: 3px outset #c0c0c0;
+  font-weight: bold;
+}
+
+.button.default:active {
+  border: 3px inset #c0c0c0;
+}
+
+/* Classic Windows dialog icons */
+.icon-information::before { content: "ℹ️"; }
+.icon-warning::before { content: "⚠️"; }
+.icon-error::before { content: "❌"; }
+.icon-question::before { content: "❓"; }
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .container {
+    padding: 5px;
+  }
+  
+  .window {
+    margin: 5px;
+  }
+  
+  .col,
+  .col-6,
+  .col-4,
+  .col-3 {
+    flex: 1 1 100%;
+  }
+  
+  .row {
+    flex-direction: column;
+  }
+  
+  .status-bar {
+    position: relative;
+    margin-top: 16px;
+  }
+}

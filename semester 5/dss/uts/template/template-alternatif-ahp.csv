@@ -1,0 +1,29 @@
+# Matriks Alternatif untuk K1,,,
+Alternatif,A1,A2,A3
+A1,1,3,3
+A2,0.333,1,2
+A3,0.333,0.5,1
+,,,
+# Matriks Alternatif untuk K2,,,
+Alternatif,A1,A2,A3
+A1,1,2,4
+A2,0.5,1,3
+A3,0.25,0.333,1
+,,,
+# Matriks Alternatif untuk K3,,,
+Alternatif,A1,A2,A3
+A1,1,2,1
+A2,0.5,1,2
+A3,1,0.5,1
+,,,
+# Matriks Alternatif untuk K4,,,
+Alternatif,A1,A2,A3
+A1,1,2,3
+A2,0.5,1,6
+A3,0.333,0.167,1
+,,,
+# Matriks Alternatif untuk K5,,,
+Alternatif,A1,A2,A3
+A1,1,4,3
+A2,0.25,1,2
+A3,0.333,0.5,1
